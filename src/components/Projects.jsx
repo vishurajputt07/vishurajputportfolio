@@ -1,7 +1,7 @@
 import React from 'react'
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa'
 import './Projects.css'
-
+// Component to display featured projects
 const Projects = () => {
   const projects = [
     {
